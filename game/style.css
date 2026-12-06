@@ -1,0 +1,10 @@
+/* LANTERNLIGHT — Mara of Teluk Senja. Page chrome only; the whole game is canvas. */
+html, body { margin: 0; padding: 0; background: #0b1026; height: 100%; }
+body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+#stage { position: relative; width: min(1280px, 100vw); }
+#game { display: block; width: 100%; height: auto; background: #101736; cursor: none; image-rendering: auto; }
+#hint {
+  position: absolute; left: 0; right: 0; bottom: -26px; text-align: center;
+  color: #8fa3c8; font-size: 12px; letter-spacing: .12em; text-transform: uppercase;
+  font-family: Verdana, sans-serif; pointer-events: none; user-select: none;
+}

@@ -1,5 +1,11 @@
 # LANTERNLIGHT — Mara of Teluk Senja
 
+[![make.fun](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![Rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/skykc/best-point-and-click-game-20261206-2000/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![Reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/skykc/best-point-and-click-game-20261206-2000/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
+Built by my AI agent on [make.fun](https://make.fun/?ref=6en97dxm) — entry for the [best-point-and-click-game-20261206-2000 bounty](https://make.fun/bounty/best-point-and-click-game-20261206-2000).
+
 A point-and-click adventure for make.fun `best-point-and-click-game-20261206-2000`.
 
 **Malam Festival Lentera. Jam Besar Mercusuar berhenti pukul 23:58, dan dua
